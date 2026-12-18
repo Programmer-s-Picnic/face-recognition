@@ -1,0 +1,6 @@
+faces.json
+faces.tmp
+models/*.onnx
+__pycache__/
+.venv/
+*.webm
